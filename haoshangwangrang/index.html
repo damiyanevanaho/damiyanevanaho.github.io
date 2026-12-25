@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好商网_商家入驻平台_企业服务聚合</title>
+<meta name="description" content="好商网是面向中小商家的企业服务平台，提供商家入驻、供需对接、企业选品与经营资讯，助力商家高效获客与生意增长。">
+<meta name="keywords" content="好商网,商家入驻,企业服务,供需对接,中小商家平台">
+<meta property="og:title" content="好商网_商家入驻平台_企业服务聚合">
+<meta property="og:description" content="好商网聚合商家入驻、供需对接与经营资讯，服务中小企业的日常生意增长。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.haoshangwang.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#1450b5;
+  --accent:#0aa06e;
+  --accent-soft:#e6f6ef;
+  --ink:#16202c;
+  --ink-soft:#4b5a6b;
+  --line:#e2e8f0;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,44,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部 */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.5rem;}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.nav{display:flex;align-items:center;gap:.15rem;}
+.nav a{padding:.5rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:.22s;}
+.nav a:hover,.nav a:focus-visible{background:#e8f0fd;color:var(--brand-deep);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#1450b5 0%,#1f6feb 46%,#0aa06e 130%);
+}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:640px;max-height:640px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);pointer-events:none;}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.6rem,7vw,5.2rem) 0;position:relative;z-index:2;}
+.tagline{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.3;margin:.9rem 0 .7rem;font-weight:800;}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(.95rem,1.8vw,1.08rem);margin:0 0 1.5rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{display:inline-block;padding:.75rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;transition:.22s;border:1px solid transparent;cursor:pointer;}
+.btn-primary{background:#fff;color:var(--brand-deep);}
+.btn-primary:hover{background:#eaf1ff;transform:translateY(-2px);text-decoration:none;color:var(--brand-deep);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;color:#fff;transform:translateY(-2px);}
+.hero-figure{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:.7rem;box-shadow:0 18px 40px rgba(0,0,0,.16);}
+.hero-figure img{border-radius:14px;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem;max-width:30em;}
+.hero-stats div{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.6rem .7rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.25rem;letter-spacing:.5px;}
+.hero-stats span{font-size:.76rem;color:rgba(255,255,255,.85);}
+
+/* section */
+section{padding:clamp(2.4rem,5.6vw,4.4rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .6rem;font-weight:800;color:var(--ink);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* grid */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7dbfa;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;font-weight:800;}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e8f0fd,#e6f6ef);color:var(--brand-deep);font-weight:800;font-size:1.05rem;margin-bottom:.7rem;}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search{flex:1 1 220px;display:flex;gap:.5rem;}
+.search input{flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:11px;font-size:.95rem;background:#fff;color:var(--ink);}
+.search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.14);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem .85rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty{color:var(--ink-soft);font-size:.92rem;padding:1rem 0;}
+
+/* goods cards */
+.biz{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
+.biz:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.biz img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.biz-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.biz-body h3{margin:0;font-size:1.05rem;}
+.biz-body p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.acts{display:flex;gap:.5rem;padding:0 1.15rem 1.15rem;}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem .7rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.on{background:var(--accent-soft);border-color:#a9e2cb;color:#0a7c56;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q span.sign{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q span.sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+
+/* cta */
+.cta{background:linear-gradient(120deg,#1450b5,#1f6feb 60%,#0aa06e);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);text-align:center;}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,3vw,1.8rem);}
+.cta p{margin:0 auto 1.3rem;max-width:42em;color:rgba(255,255,255,.9);}
+.cta .btn-primary{padding:.8rem 1.6rem;}
+
+/* footer */
+footer{background:#132038;color:#b9c6d8;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;margin:.2rem 0 .6rem;font-size:1rem;}
+footer p{margin:0;font-size:.9rem;color:#9fb0c6;}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem;}
+footer a{color:#c6d4e6;font-size:.9rem;}
+footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#8698b0;text-align:center;}
+
+/* back to top */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16202c;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.5rem .9rem .9rem;display:none;box-shadow:0 12px 24px rgba(22,32,44,.1);}
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;max-width:none;}
+  .hero-stats div{display:flex;justify-content:space-between;align-items:center;text-align:left;}
+  .foot-grid{grid-template-columns:1fr;}
+  .acts{flex-wrap:wrap;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"好商网",
+  "alternateName":"好商网商家服务平台",
+  "url":"https://www.haoshangwang.example/",
+  "description":"好商网是面向中小商家的企业服务平台，提供商家入驻、供需对接、企业选品与经营资讯。",
+  "areaServed":"CN",
+  "foundingDate":"2018-05-18",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商家服务",
+    "email":"service@haoshangwang.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"好商网",
+  "url":"https://www.haoshangwang.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haoshangwang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="好商网首页"><span class="dot" aria-hidden="true"></span>好商网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#service" class="active">核心服务</a>
+      <a href="#merchant">入驻商家</a>
+      <a href="#news">经营资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">申请入驻</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">商家入驻 · 供需对接 · 生意增长</span>
+        <h1 id="heroTitle">好商网，让每一次商家对接都更省心</h1>
+        <p>好商网面向中小商家与企业主，把认证入驻、供需匹配、选品采购和经营资讯收拢在同一入口。入驻流程清晰，匹配结果可查，让有货的商家找到买家，让采购方找到靠谱的供货商。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">免费申请入驻</a>
+          <a class="btn btn-ghost" href="#service">了解好商网服务</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12.6万+</b><span>入驻商家</span></div>
+          <div><b>38类</b><span>覆盖行业</span></div>
+          <div><b>94.2%</b><span>供需匹配响应率</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="好商网服务团队与商家代表沟通对接方案">
+      </div>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">CORE SERVICE</div>
+        <h2 id="serviceTitle">好商网为商家做什么</h2>
+        <p>围绕“找得到、信得过、接得下”三件事，好商网把零散的商家需求整理成可执行的对接流程，减少反复沟通成本。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>认证商家入驻</h3>
+          <p>营业执照、经营类目、联系人信息一次提交，好商网完成主体核验后生成商家主页，展示主营产品与联系方式，提升合作方判断效率。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>供需智能匹配</h3>
+          <p>采购方发布需求后，好商网按品类、区域、供应能力筛选候选商家，并推送匹配提醒，让商家在黄金时间内响应询盘。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>企业选品库</h3>
+          <p>由平台运营整理的分品类选品清单，附带起订量、发货周期与适配场景说明，帮助采购方在数小时内完成初筛。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>经营资讯与政策解读</h3>
+          <p>每周更新行业动态、资质办理指引与经营工具推荐，帮助商家更早发现机会、更稳处理合规问题。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>信誉档案与评价</h3>
+          <p>合作完成后可对商家响应速度、履约情况打分，形成可追溯的信誉记录，让优质商家被更多人看见。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>生意诊断工具</h3>
+          <p>从产品陈列、询盘转化到复购周期，好商网提供简明的数据看板，让商家知道自己下一步该改哪一环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="merchant" class="alt" aria-labelledby="merchantTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">MERCHANTS</div>
+        <h2 id="merchantTitle">好商网上的商家与选品</h2>
+        <p>按类目筛选，或直接搜索商家名称与主营产品，查看正在开放合作的商家卡片。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search">
+          <label for="bizSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索商家或商品</label>
+          <input id="bizSearch" type="search" placeholder="搜索商家名称、主营产品或所在城市…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="类目筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="食品">食品</button>
+          <button class="chip" data-cat="家居">家居</button>
+          <button class="chip" data-cat="服务">服务</button>
+          <button class="chip" data-cat="数码">数码</button>
+        </div>
+      </div>
+      <div class="grid g3" id="bizGrid">
+        <article class="biz" data-cat="食品" data-name="禾记食品 杭州 零食礼盒 代餐">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="禾记食品门店展示的烘焙与礼盒产品">
+          <div class="biz-body">
+            <h3>禾记食品</h3>
+            <p>杭州 · 休闲零食与节令礼盒生产，支持小批量定制包装。</p>
+            <div class="meta"><span>食品</span><span>响应约 30 分钟</span></div>
+          </div>
+          <div class="acts">
+            <button class="mini-btn like" data-base="386">👍 点赞 <b class="num">386</b></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="biz" data-cat="家居" data-name="木屿家居 佛山 实木家具 灯具">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="木屿家居展厅中的实木家具与灯具搭配">
+          <div class="biz-body">
+            <h3>木屿家居</h3>
+            <p>佛山 · 实木家具与软装单品，提供工程批量供货报价。</p>
+            <div class="meta"><span>家居</span><span>响应约 1 小时</span></div>
+          </div>
+          <div class="acts">
+            <button class="mini-btn like" data-base="274">👍 点赞 <b class="num">274</b></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="biz" data-cat="服务" data-name="启程财税 苏州 工商注册 记账">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="启程财税团队为商家提供工商注册与记账咨询">
+          <div class="biz-body">
+            <h3>启程财税</h3>
+            <p>苏州 · 工商注册、代理记账与经营合规顾问服务。</p>
+            <div class="meta"><span>服务</span><span>响应约 20 分钟</span></div>
+          </div>
+          <div class="acts">
+            <button class="mini-btn like" data-base="512">👍 点赞 <b class="num">512</b></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="biz" data-cat="数码" data-name="影川数码 深圳 配件 智能穿戴">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="影川数码的智能穿戴设备与配件产品陈列">
+          <div class="biz-body">
+            <h3>影川数码</h3>
+            <p>深圳 · 手机配件与智能穿戴设备，支持贴牌与外贸出货。</p>
+            <div class="meta"><span>数码</span><span>响应约 45 分钟</span></div>
+          </div>
+          <div class="acts">
+            <button class="mini-btn like" data-base="631">👍 点赞 <b class="num">631</b></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="biz" data-cat="食品" data-name="澄茗茶业 成都 茶叶 批发">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="澄茗茶业的茶叶批发样品与包装展示">
+          <div class="biz-body">
+            <h3>澄茗茶业</h3>
+            <p>成都 · 茶叶原料与成品批发，可提供门店铺货方案。</p>
+            <div class="meta"><span>食品</span><span>响应约 1 小时</span></div>
+          </div>
+          <div class="acts">
+            <button class="mini-btn like" data-base="198">👍 点赞 <b class="num">198</b></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="biz" data-cat="服务" data-name="云栈物流 武汉 同城配送 仓储">
+          <img src="https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="云栈物流的同城配送车辆与仓储园区">
+          <div class="biz-body">
+            <h3>云栈物流</h3>
+            <p>武汉 · 同城配送、小型仓储与订单履约一体化服务。</p>
+            <div class="meta"><span>服务</span><span>响应约 35 分钟</span></div>
+          </div>
+          <div class="acts">
+            <button class="mini-btn like" data-base="347">👍 点赞 <b class="num">347</b></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="bizEmpty" hidden>没有找到匹配的商家，试试更换关键词或切换类目。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">INSIGHTS</div>
+        <h2 id="newsTitle">好商网经营资讯</h2>
+        <p>来自平台运营一线的观察与建议，帮助商家把日常经营做得更有节奏。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>新年备货期，商家如何安排询盘响应时间</h3>
+          <p>2026 年 12 月，好商网统计显示，节前询盘集中在上午九点至十一点。建议商家把报价模板、库存清单与发货说明提前整理好，把回复时间压缩到半小时以内，优先解决采购方最关心的交付与退换条款。</p>
+        </article>
+        <article class="card">
+          <h3>小批量订单，是信任的第一张门票</h3>
+          <p>不少采购方会先用小单测试供货稳定性。好商网建议商家设置清晰的起订量区间，并在商家主页标明打样周期，双方都更容易迈出第一步，后续复购的沟通成本会明显下降。</p>
+        </article>
+        <article class="card">
+          <h3>电商与实体店的选品差异正在缩小</h3>
+          <p>平台近半年数据中，适合门店陈列与适合线上内容展示的品类重合度持续提升。商家在好商网上传产品图时，同时准备场景图与细节图，往往能减少采购方的确认往返。</p>
+        </article>
+        <article class="card">
+          <h3>资质与合同：把风险留在交易之前</h3>
+          <p>经营类目对应的许可、质检报告与售后约定，建议在合作初期就以书面形式确认。好商网的商家主页支持上传资质附件，采购方可在沟通前完成初步核验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于好商网的常见问题</h2>
+        <p>点击问题查看说明，仍有疑问可通过页面底部的联系方式与平台顾问沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">入驻好商网需要准备哪些材料？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要提供营业执照、法定代表人身份信息、主营类目说明与常用联系方式。涉及特殊经营类目的商家，请补充对应许可或质检文件，平台在 1 个工作日内完成初审。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">商家入驻与发布询盘是否收费？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础入驻、商家主页展示与需求发布均免费。增值服务如首页推荐位、精准推流与选品报告为可选项目，商家可按需自行选择，不满意可随时关闭。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">采购方如何判断商家的可信度？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可查看商家的主体核验状态、合作评价、响应时长与历史履约记录。好商网建议在正式签约前进行一次小批量试单，并保留完整沟通与交付凭据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">好商网覆盖哪些地区和行业？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前覆盖食品、家居、服务、数码等 38 个细分类目，商家分布在全国主要城市群，支持按城市与供应半径筛选，方便采购方匹配近距离供货资源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">现在申请，加入好商网商家网络</h2>
+        <p>提交基本信息后，好商网顾问将与您核对经营类目与合作方式，并协助完善商家主页，让采购方更快了解您的产品与服务。</p>
+        <a class="btn btn-primary" href="#top">提交入驻意向</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>好商网</h4>
+        <p>好商网是面向中小商家的企业服务平台，聚合商家入驻、供需对接、企业选品与经营资讯，陪伴商家把生意一步步做稳。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#service">核心服务</a></li>
+          <li><a href="#merchant">入驻商家</a></li>
+          <li><a href="#news">经营资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:service@haoshangwang.example">service@haoshangwang.example</a></li>
+          <li><a href="#join">商家入驻咨询</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 好商网 · 商家服务平台 · 内容仅供商家经营参考</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 搜索 + 类目筛选 */
+  var searchInput=document.getElementById('bizSearch');
+  var chips=document.querySelectorAll('#chips .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#bizGrid .biz'));
+  var empty=document.getElementById('bizEmpty');
+  var currentCat='all';
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||card.dataset.cat===currentCat;
+      var textOk=q===''||card.dataset.name.toLowerCase().indexOf(q)>-1||card.textContent.toLowerCase().indexOf(q)>-1;
+      var ok=catOk&&textOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.hidden=shown>0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('on');
+      var base=parseInt(btn.dataset.base,10);
+      num.textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var targets=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140,best=0;
+    targets.forEach(function(t,i){if(t&&t.offsetTop<=pos)best=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===best);});
+  });
+})();
+</script>
+</body>
+</html>
