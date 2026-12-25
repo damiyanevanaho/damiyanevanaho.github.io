@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精一二产区无人区_一二产区无人区品牌_国精产区探索官网</title>
+<meta name="description" content="国精一二产区无人区品牌官网：解析一产区本源产线与二产区精工产线的溯源体系，公开无人区勘测数据与精品系列，查看产区资讯与常见问答。">
+<meta name="keywords" content="国精一二产区无人区,一二产区无人区品牌,国精产区探索,国精官网">
+<meta name="author" content="国精">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://guojing.example.com/">
+<meta property="og:title" content="国精一二产区无人区 — 产区溯源与前沿勘测">
+<meta property="og:description" content="一产区守原料，二产区守工艺，无人区守前沿。查看国精的产区档案、精品系列与勘测日志。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#12494a;
+  --brand-2:#1d6b68;
+  --accent:#c4813a;
+  --accent-dark:#8a5620;
+  --ink:#1d2a2e;
+  --muted:#57696f;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --line:#dfe7e9;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(18,73,74,.10);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:1rem;
+  line-height:1.78;
+  color:var(--ink);
+  background:var(--bg);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);}
+h1,h2,h3{margin:0 0 .6rem;line-height:1.3;letter-spacing:.01em;}
+h1{font-size:clamp(2.1rem,6vw,3.4rem);font-weight:800;letter-spacing:.06em;}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:700;}
+h3{font-size:1.12rem;font-weight:700;}
+p{margin:0 0 1rem;}
+ul{margin:0;padding:0;list-style:none;}
+.container{width:min(92%,var(--maxw));margin:0 auto;}
+:focus-visible{outline:3px solid rgba(196,129,58,.65);outline-offset:3px;border-radius:6px;}
+
+/* ---------- 头部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  width:min(92%,var(--maxw));margin:0 auto;padding:.72rem 0;
+}
+.logo{
+  font-size:1.34rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:999px;padding:.42rem .9rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-list{display:flex;align-items:center;gap:1.4rem;}
+.nav-list a{
+  text-decoration:none;color:var(--ink);font-size:.95rem;font-weight:600;
+  padding:.25rem 0;position:relative;transition:color .2s ease;
+}
+.nav-list a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;
+  background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;
+}
+.nav-list a:hover{color:var(--brand-2);}
+.nav-list a:hover::after{transform:scaleX(1);}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  position:relative;display:flex;align-items:center;
+  min-height:clamp(520px,78vh,720px);
+  color:#eef4f4;
+  background:
+    linear-gradient(125deg,rgba(9,38,40,.93) 0%,rgba(18,73,74,.78) 52%,rgba(18,73,74,.42) 100%),
+    url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  padding:clamp(3.5rem,8vw,6rem) 0;
+}
+.hero-inner{max-width:50rem;}
+.eyebrow{
+  display:inline-block;margin:0 0 1rem;
+  font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#f0d7b4;border-left:3px solid var(--accent);padding-left:.7rem;
+}
+.hero-sub{font-size:clamp(1rem,2.2vw,1.22rem);font-weight:600;color:#dbe9e9;margin-bottom:.9rem;}
+.hero-desc{color:#c7dada;max-width:42rem;margin-bottom:1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:1.8rem;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-size:.9rem;color:#a9c4c4;}
+.hero-meta li{display:flex;align-items:center;gap:.5rem;}
+.hero-meta li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);}
+
+/* ---------- 按钮 ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:700;text-decoration:none;cursor:pointer;
+  transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease;
+}
+.btn-primary{background:var(--accent);color:#12302f;}
+.btn-primary:hover{background:#d3903f;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#eef4f4;border-color:rgba(238,244,244,.5);}
+.btn-ghost:hover{background:rgba(238,244,244,.14);transform:translateY(-2px);}
+
+/* ---------- 通用区块 ---------- */
+.section{padding:clamp(3rem,6vw,5rem) 0;}
+.section-alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:48rem;margin-bottom:2.2rem;}
+.section-kicker{
+  margin:0 0 .6rem;font-size:.78rem;letter-spacing:.2em;color:var(--accent);
+  text-transform:uppercase;font-weight:700;
+}
+.section-lead{color:var(--muted);margin:0;}
+
+/* ---------- 产区卡片 ---------- */
+.origin-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+@media (min-width:768px){.origin-grid{grid-template-columns:repeat(2,1fr);}}
+.origin-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 18px rgba(18,73,74,.06);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.origin-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.media{aspect-ratio:16/10;background:#dde7e8;overflow:hidden;margin:0;}
+.media img{width:100%;height:100%;object-fit:cover;}
+.origin-body{padding:1.4rem 1.3rem 1.6rem;}
+.ticks{margin-top:.6rem;display:grid;gap:.5rem;}
+.ticks li{
+  position:relative;padding-left:1.5rem;font-size:.92rem;color:var(--muted);
+}
+.ticks li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;
+  border-radius:2px;background:var(--accent);opacity:.85;
+}
+
+/* ---------- 无人区探索 ---------- */
+.timeline-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;margin-bottom:2rem;}
+@media (min-width:768px){.timeline-grid{grid-template-columns:repeat(3,1fr);}}
+.step{
+  background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:10px;padding:1.2rem 1.2rem 1.3rem;
+  transition:background .25s ease,transform .25s ease;
+}
+.step:hover{background:#fff;transform:translateY(-3px);}
+.step .num{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;font-weight:700;
+  color:var(--brand-2);margin-bottom:.45rem;
+}
+.step p{color:var(--muted);font-size:.93rem;margin:0;}
+.stats{
+  display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);
+  background:var(--brand);border-radius:var(--radius);
+  padding:1.5rem 1.2rem;color:#e6f0f0;
+}
+@media (min-width:768px){.stats{grid-template-columns:repeat(4,1fr);padding:1.8rem 1.6rem;}}
+.stat{text-align:center;}
+.stat strong{display:block;font-size:clamp(1.5rem,4vw,2.1rem);color:#f0d7b4;line-height:1.2;}
+.stat span{font-size:.86rem;color:#a9c4c4;}
+
+/* ---------- 精品系列 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.45rem 1.1rem;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#eef4f4;}
+.product-grid{display:grid;gap:1.5rem;grid-template-columns:1fr;}
+@media (min-width:768px){.product-grid{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:1024px){.product-grid{grid-template-columns:repeat(3,1fr);}}
+.product-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d8da;}
+.product-media{aspect-ratio:4/3;background:#dde7e8;overflow:hidden;margin:0;}
+.product-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.product-card:hover .product-media img{transform:scale(1.04);}
+.product-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.product-body p{color:var(--muted);font-size:.92rem;flex:1;}
+.chip{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand);background:rgba(29,107,104,.12);
+  border-radius:999px;padding:.18rem .7rem;margin-bottom:.6rem;
+}
+.chip-alt{color:var(--accent-dark);background:rgba(196,129,58,.16);}
+.card-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem;}
+.card-actions button{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#f7fafb;color:var(--muted);
+  border-radius:999px;padding:.34rem .85rem;font-size:.84rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.card-actions button:hover{border-color:var(--brand-2);color:var(--brand);}
+.like-btn.liked{background:rgba(196,129,58,.16);border-color:var(--accent);color:var(--accent-dark);}
+.fav-btn.active{background:rgba(29,107,104,.14);border-color:var(--brand-2);color:var(--brand);}
+.empty{margin:1rem 0 0;color:var(--muted);font-size:.92rem;}
+
+/* ---------- 产区资讯 ---------- */
+.search-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.2rem;}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;width:100%;
+  font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#93a5aa;}
+.search-hint{font-size:.86rem;color:var(--muted);min-height:1.3em;}
+.journal-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+@media (min-width:768px){.journal-grid{grid-template-columns:repeat(2,1fr);}}
+.journal-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.25rem 1.2rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.journal-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8da;}
+.journal-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.5rem;}
+.journal-head time{font-size:.8rem;color:#8a9ea3;}
+.journal-card h3{margin-bottom:.45rem;}
+.journal-card p{color:var(--muted);font-size:.92rem;margin-bottom:0;}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:52rem;}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  overflow:hidden;transition:border-color .25s ease;
+}
+details.faq + details.faq{margin-top:.85rem;}
+details.faq[open]{border-color:#c1d4d6;box-shadow:0 6px 18px rgba(18,73,74,.07);}
+details.faq summary{
+  cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:1.05rem 1.2rem;font-weight:700;font-size:.98rem;color:var(--brand);
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";font-size:1.3rem;line-height:1;color:var(--accent);transition:transform .25s ease;
+}
+details.faq[open] summary::after{content:"−";transform:rotate(180deg);}
+.faq-body{padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.93rem;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:var(--brand);color:#c7dada;padding:clamp(2.5rem,5vw,3.4rem) 0 1.6rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;}
+@media (min-width:768px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr;}}
+.footer-brand h2{color:#eef4f4;font-size:1.4rem;letter-spacing:.12em;margin-bottom:.7rem;}
+.footer-brand p{font-size:.92rem;max-width:26rem;}
+.footer-col h3{color:#f0d7b4;font-size:.95rem;letter-spacing:.08em;margin-bottom:.8rem;}
+.footer-col ul{display:grid;gap:.5rem;}
+.footer-col a{color:#c7dada;text-decoration:none;font-size:.9rem;transition:color .2s ease;}
+.footer-col a:hover{color:#f0d7b4;}
+.footer-col button{
+  border:1px solid rgba(199,218,218,.45);background:transparent;color:#c7dada;
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.footer-col button:hover{background:rgba(199,218,218,.14);color:#f0d7b4;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(199,218,218,.22);
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;
+  font-size:.84rem;color:#9db9b9;
+}
+
+/* ---------- 悬浮元素 ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#eef4f4;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,73,74,.28);
+  opacity:0;pointer-events:none;transform:translateY(.6rem);
+  transition:opacity .3s ease,transform .3s ease,background .2s ease;
+}
+.to-top:hover{background:var(--brand-2);}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;z-index:90;
+  transform:translate(-50%,1rem);padding:.62rem 1.25rem;border-radius:999px;
+  background:#0e3536;color:#eef4f4;font-size:.9rem;font-weight:600;
+  box-shadow:0 10px 26px rgba(9,38,40,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.is-hidden{display:none !important;}
+
+/* ---------- 移动端导航 ---------- */
+@media (max-width:767px){
+  .nav-toggle{display:inline-flex;}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    display:none;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(18,73,74,.10);
+  }
+  .primary-nav.open{display:block;}
+  .nav-list{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0;}
+  .nav-list li{border-bottom:1px solid var(--line);}
+  .nav-list li:last-child{border-bottom:none;}
+  .nav-list a{display:block;padding:.85rem 4.5vw;}
+  .nav-list a::after{display:none;}
+}
+@media (min-width:768px){
+  .primary-nav{display:block;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="logo" href="#top">国精<span>·</span>产区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#origin">产区溯源</a></li>
+        <li><a href="#explore">无人区探索</a></li>
+        <li><a href="#series">精品系列</a></li>
+        <li><a href="#journal">产区资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner container">
+      <p class="eyebrow">国精品牌 · 产区溯源与前沿勘测计划</p>
+      <h1 id="hero-title">国精一二产区无人区</h1>
+      <p class="hero-sub">一产区守原料，二产区守工艺，无人区守前沿。</p>
+      <p class="hero-desc">国精把产区分成两级：一产区的十二个原料地块决定品质底子，二产区的八条精工产线决定交付精度；而在无人区，三处勘测站用九年的风沙与温差数据，持续为产品写入极端环境下的耐候标准。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#origin">产区档案</a>
+        <a class="btn btn-ghost" href="#series">精品系列</a>
+      </div>
+      <ul class="hero-meta">
+        <li>12 个一级产区</li>
+        <li>8 条二级精工产线</li>
+        <li>3 处无人区勘测站</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="origin" class="section section-alt" aria-labelledby="origin-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">Origin Archive</p>
+        <h2 id="origin-title">一产区与二产区：国精的双层产线结构</h2>
+        <p class="section-lead">在国精一二产区无人区的体系里，产区不是一枚地理标签，而是一条可以查证的链条。一产区负责原料本源，二产区负责工艺精工，两者之间由批次号、温湿度记录与工序档案连接，任何一件产品都能顺着链条往回走。</p>
+      </header>
+      <div class="origin-grid">
+
+        <article class="origin-card">
+          <figure class="media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="一产区原料带清晨薄雾中的林间道路" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="origin-body">
+            <h3>一产区 · 本源产线</h3>
+            <p>一产区分布在北纬 36° 的原料带，由十二个一级产区组成。原料入库即生成批次号，72 小时内可回溯到具体地块、采收班组与仓储温湿度记录，批次卡的编号会一直跟随到成品。</p>
+            <ul class="ticks">
+              <li>批次号 72 小时可回溯</li>
+              <li>27 道初检工序，逐批留样</li>
+              <li>年均入库原料 12 万吨</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="origin-card">
+          <figure class="media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="二产区精工产线外景与远处山脊轮廓" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="origin-body">
+            <h3>二产区 · 精工产线</h3>
+            <p>二产区由八条精工产线组成，承接一产区的半成品。数控设备与传统手工并行：关键尺寸误差控制在 0.02 毫米以内，打样周期压缩到 7 天，并支持 50 件起的小批量柔性交付。</p>
+            <ul class="ticks">
+              <li>关键尺寸公差 0.02 毫米</li>
+              <li>7 天完成打样与复检</li>
+              <li>50 件起支持柔性交付</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="explore" class="section" aria-labelledby="explore-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">Frontier Log</p>
+        <h2 id="explore-title">无人区探索：把极限条件写进日常标准</h2>
+        <p class="section-lead">国精在无人区设立三处勘测站，海拔从 1200 米到 4300 米，连续 9 年记录风沙、温差与紫外线数据。这些记录最终被翻译成产品的耐候、握持与密封参数，让“无人区”不只是一句概念词。</p>
+      </header>
+      <div class="timeline-grid">
+        <div class="step">
+          <span class="num">01 / 地理无人区</span>
+          <h3>高海拔取样</h3>
+          <p>勘测队在不同海拔点位布设样件，记录极端温差下的材料形变与表面损耗，形成逐年可比的对照表。</p>
+        </div>
+        <div class="step">
+          <span class="num">02 / 技术无人区</span>
+          <h3>数据转参数</h3>
+          <p>43 项工艺专利中有 17 项直接来自勘测数据，把风沙磨损、干湿循环与温差疲劳写进生产参数。</p>
+        </div>
+        <div class="step">
+          <span class="num">03 / 审美无人区</span>
+          <h3>地貌语言入器物</h3>
+          <p>与独立设计师联名，把粗粝的地貌质感转译成器物的线条、肌理与配色，让产地感可被触摸。</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12</strong><span>一级产区</span></div>
+        <div class="stat"><strong>8</strong><span>二级精工产线</span></div>
+        <div class="stat"><strong>3</strong><span>无人区勘测站</span></div>
+        <div class="stat"><strong>43</strong><span>项工艺专利</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" class="section section-alt" aria-labelledby="series-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">Collection</p>
+        <h2 id="series-title">精品系列：按产地归档的日常器物</h2>
+        <p class="section-lead">每一件产品都标注产区来源。你可以按一产区、二产区或无人区筛选，查看对应的材料与工艺说明。</p>
+      </header>
+
+      <div class="filter-bar" role="group" aria-label="按产区筛选精品系列">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="p1" aria-pressed="false">一产区</button>
+        <button class="filter-btn" data-filter="p2" aria-pressed="false">二产区</button>
+        <button class="filter-btn" data-filter="no" aria-pressed="false">无人区</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card" data-tag="p1">
+          <figure class="product-media">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=600&q=80" alt="一产区原初手作杯的杯壁手工旋纹" width="600" height="450" loading="lazy">
+          </figure>
+          <div class="product-body">
+            <span class="chip">一产区</span>
+            <h3>原初手作杯</h3>
+            <p>一产区古法拉坯，杯壁保留手工旋纹；每只杯子附带产区批次卡，可查地块与窑次。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-base="126" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">126</span></button>
+              <button class="fav-btn" aria-pressed="false"><span class="fav-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-tag="p2">
+          <figure class="product-media">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=80" alt="二产区锻面厨刀在木质台面上的使用场景" width="600" height="450" loading="lazy">
+          </figure>
+          <div class="product-body">
+            <span class="chip">二产区</span>
+            <h3>锻面厨刀</h3>
+            <p>二产区数控开刃加手工复刃，刃口公差 0.02 毫米，适合高频切削与长时间握持。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-base="94" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">94</span></button>
+              <button class="fav-btn" aria-pressed="false"><span class="fav-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-tag="no">
+          <figure class="product-media">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=600&q=80" alt="无人区极境地毯在户外露营场景中的铺设效果" width="600" height="450" loading="lazy">
+          </figure>
+          <div class="product-body">
+            <span class="chip">无人区</span>
+            <h3>极境地毯</h3>
+            <p>沿用无人区勘测站的防风沙组织方案，耐候纤维编织，适合露台、庭院与户外场景。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-base="73" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">73</span></button>
+              <button class="fav-btn" aria-pressed="false"><span class="fav-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-tag="p1">
+          <figure class="product-media">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=80" alt="一产区溯源砂壶的壶身与泥料质感" width="600" height="450" loading="lazy">
+          </figure>
+          <div class="product-body">
+            <span class="chip">一产区</span>
+            <h3>溯源砂壶</h3>
+            <p>一产区原矿泥料，24 小时低温预烘，壶底刻印地块编号，可对照一产区档案查询。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-base="108" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">108</span></button>
+              <button class="fav-btn" aria-pressed="false"><span class="fav-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-tag="p2">
+          <figure class="product-media">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80" alt="二产区柔性光影灯在室内桌面的点亮效果" width="600" height="450" loading="lazy">
+          </figure>
+          <div class="product-body">
+            <span class="chip">二产区</span>
+            <h3>柔性光影灯</h3>
+            <p>二产区柔性产线小批量定制，三档色温可调，交付周期 7 天，适合连锁空间统一采购。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-base="61" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">61</span></button>
+              <button class="fav-btn" aria-pressed="false"><span class="fav-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-tag="no">
+          <figure class="product-media">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80" alt="无人区勘测联名收纳箱的密封结构与外观细节" width="600" height="450" loading="lazy">
+          </figure>
+          <div class="product-body">
+            <span class="chip">无人区</span>
+            <h3>勘测联名收纳箱</h3>
+            <p>与独立设计师联名，密封结构取自无人区勘测记录，防尘防潮，适合器材与工具收纳。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-base="85" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">85</span></button>
+              <button class="fav-btn" aria-pressed="false"><span class="fav-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="seriesEmpty" hidden>该产区暂无在售系列，请切换其他筛选项。</p>
+    </div>
+  </section>
+
+  <section id="journal" class="section" aria-labelledby="journal-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">Journal</p>
+        <h2 id="journal-title">产区资讯：批次复盘、工艺解析与勘测日志</h2>
+        <p class="section-lead">来自一产区、二产区与无人区勘测站的一线记录，持续更新国精一二产区无人区计划的最新进展。</p>
+      </header>
+
+      <div class="search-row">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="journalSearch" class="is-hidden" style="position:absolute;left:-9999px;">搜索产区资讯</label>
+          <input type="search" id="journalSearch" placeholder="搜索资讯标题或关键词，例如“一产区”“无人区”" autocomplete="off">
+        </div>
+        <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="journal-grid" id="journalGrid">
+
+        <article class="journal-card">
+          <div class="journal-head">
+            <span class="chip chip-alt">解析</span>
+            <time datetime="2026-11-18">2026-11-18</time>
+          </div>
+          <h3>一产区春汛后的原料窗口期：批次复盘</h3>
+          <p>春汛退去后的两周，是一产区原料含水率最稳定的窗口。本篇复盘今年十二个一级产区的入库节奏、初检淘汰率与批次留存策略。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-base="88" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">88</span></button>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="journal-head">
+            <span class="chip chip-alt">工艺</span>
+            <time datetime="2026-10-27">2026-10-27</time>
+          </div>
+          <h3>二产区柔性产线的七日交付实验</h3>
+          <p>把打样周期压到 7 天，需要在排产、夹具与质检之间重新分工。二产区用三条精工产线跑了 21 组实验，本文公开其中的排产逻辑。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-base="64" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">64</span></button>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="journal-head">
+            <span class="chip chip-alt">勘测</span>
+            <time datetime="2026-09-30">2026-09-30</time>
+          </div>
+          <h3>无人区勘测站第 9 年：温差曲线说明了什么</h3>
+          <p>连续九年、三处站点的温度与风沙记录，最终沉淀成 43 项工艺参数。本文挑出对日常器物影响最直接的四条。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-base="102" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">102</span></button>
+          </div>
+        </article>
+
+        <article class="journal-card">
+          <div class="journal-head">
+            <span class="chip chip-alt">品牌</span>
+            <time datetime="2026-12-10">2026-12-10</time>
+          </div>
+          <h3>国精一二产区无人区计划 2026 年度公开答卷</h3>
+          <p>一产区新增两个地块、二产区上线一条柔性线、无人区站点补装风速仪，年度答卷把进展与不足一并列出。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-base="117" aria-pressed="false"><span class="like-label">点赞</span><span class="like-count">117</span></button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section section-alt" aria-labelledby="faq-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">Q &amp; A</p>
+        <h2 id="faq-title">常见问答：关于产区体系与勘测标准</h2>
+        <p class="section-lead">关于国精一二产区无人区，最常被问到的五个问题。</p>
+      </header>
+      <div class="faq-list">
+
+        <details class="faq" open>
+          <summary>国精一二产区无人区具体指什么？</summary>
+          <div class="faq-body">它是一套产区体系：一产区管原料本源，二产区管精工产线，无人区负责极端环境下的勘测，为产品的耐候与密封标准提供数据支撑。</div>
+        </details>
+
+        <details class="faq">
+          <summary>一产区与二产区的区别在哪？</summary>
+          <div class="faq-body">一产区位于原料带，负责采收、初检与批次管理；二产区承接半成品，负责精加工、打样与柔性交付，两者通过批次号衔接。</div>
+        </details>
+
+        <details class="faq">
+          <summary>无人区勘测的产品有什么不同？</summary>
+          <div class="faq-body">勘测数据会直接影响耐候、握持与密封指标，极境系列与联名款在这些参数上的标准更严格。</div>
+        </details>
+
+        <details class="faq">
+          <summary>如何查看产区批次卡？</summary>
+          <div class="faq-body">每件一产区产品都附带批次卡编号，可在产区档案中按批次号查询地块、采收班组与仓储记录。</div>
+        </details>
+
+        <details class="faq">
+          <summary>是否支持小批量定制？</summary>
+          <div class="faq-body">二产区柔性产线支持 50 件起的小批量定制，打样周期 7 天，关键尺寸公差控制在 0.02 毫米。</div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h2>国精</h2>
+        <p>国精一二产区无人区品牌官网：以可追溯的产区链条与无人区勘测数据，做经得起日常使用的器物。</p>
+      </div>
+      <div class="footer-col">
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#origin">产区溯源</a></li>
+          <li><a href="#explore">无人区探索</a></li>
+          <li><a href="#series">精品系列</a></li>
+          <li><a href="#journal">产区资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:info@guojing.example.com">info@guojing.example.com</a></li>
+          <li><span>产区合作与定制咨询</span></li>
+          <li><button type="button" id="copyLink">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精 · 一二产区无人区计划</span>
+      <span>产区溯源 · 精工交付 · 无人区勘测</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://guojing.example.com/#organization",
+      "name":"国精",
+      "alternateName":"国精一二产区无人区",
+      "url":"https://guojing.example.com/",
+      "description":"国精一二产区无人区品牌官网，公开一产区本源产线与二产区精工产线的溯源体系，并发布无人区勘测数据与产区资讯。",
+      "foundingDate":"2017",
+      "areaServed":"中国",
+      "email":"info@guojing.example.com"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://guojing.example.com/#website",
+      "name":"国精一二产区无人区",
+      "url":"https://guojing.example.com/",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://guojing.example.com/#organization"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  if(navToggle && primaryNav){
+    navToggle.addEventListener('click', function(){
+      var open = primaryNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    primaryNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      });
+    });
+    document.addEventListener('click', function(e){
+      if(primaryNav.classList.contains('open') &&
+         !primaryNav.contains(e.target) && !navToggle.contains(e.target)){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* ---------- 精品系列：标签筛选 ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var productCards = document.querySelectorAll('.product-card');
+  var seriesEmpty = document.getElementById('seriesEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      productCards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-tag') === f);
+        card.classList.toggle('is-hidden', !match);
+        if(match) visible++;
+      });
+      if(seriesEmpty) seriesEmpty.hidden = visible !== 0;
+    });
+  });
+
+  /* ---------- 资讯搜索过滤 ---------- */
+  var searchInput = document.getElementById('journalSearch');
+  var journalCards = document.querySelectorAll('.journal-card');
+  var searchHint = document.getElementById('searchHint');
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      var q = searchInput.value.trim().toLowerCase();
+      var visible = 0;
+      journalCards.forEach(function(card){
+        var text = card.textContent.toLowerCase();
+        var match = q === '' || text.indexOf(q) !== -1;
+        card.classList.toggle('is-hidden', !match);
+        if(match) visible++;
+      });
+      if(!searchHint) return;
+      if(q === ''){ searchHint.textContent = ''; }
+      else if(visible > 0){ searchHint.textContent = '找到 ' + visible + ' 条与“' + q + '”相关的资讯'; }
+      else { searchHint.textContent = '没有匹配的资讯，试试“一产区”“无人区”或“批次”'; }
+    });
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var countEl = btn.querySelector('.like-count');
+      var labelEl = btn.querySelector('.like-label');
+      if(countEl) countEl.textContent = liked ? (base + 1) : base;
+      if(labelEl) labelEl.textContent = liked ? '已点赞' : '点赞';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已点赞，感谢支持');
+    });
+  });
+
+  /* ---------- 收藏切换 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      var labelEl = btn.querySelector('.fav-label');
+      if(labelEl) labelEl.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('本页链接已复制到剪贴板');
+        }).catch(function(){ fallbackCopy(url); });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast('本页链接已复制到剪贴板');
+    } catch(e) {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    var ticking = false;
+    function updateToTop(){
+      var show = window.pageYOffset > 520;
+      toTop.classList.toggle('show', show);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function(){
+      if(!ticking){ ticking = true; window.requestAnimationFrame(updateToTop); }
+    }, {passive:true});
+    updateToTop();
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+})();
+</script>
+</body>
+</html>
